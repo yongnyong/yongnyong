@@ -1,106 +1,23 @@
-<h1 align="center">Hoyong Yang | Development Portfolio</h1>
+# 양호용 (Hoyong Yang) | Applied AI · Backend
 
-<p align="center">
-  Web Systems · Field R&D · AI/NLP · Vision AI · Network Infrastructure · Data Analysis
-</p>
+현장 카메라와 센서에서 들어오는 데이터를 분석하고, 결과를 웹에서 확인할 수 있는 서비스를 만듭니다. 영상 모델 평가부터 스트리밍, 데이터 저장, 사내 업무 시스템까지 다뤘습니다.
 
-<p align="center">
-  <a href="https://github.com/yongnyong/tovnet"><img src="https://img.shields.io/badge/TOVNET-Work_Portfolio-C8102E?style=for-the-badge"></a>
-  <a href="https://github.com/yongnyong/School-Projects"><img src="https://img.shields.io/badge/School_Projects-AI%2FData%2FNetwork-238636?style=for-the-badge"></a>
-  <a href="https://github.com/yongnyong/competition-yong"><img src="https://img.shields.io/badge/Competition-Awards_%26_Activities-111111?style=for-the-badge"></a>
-</p>
+## 대표 프로젝트
 
----
-
-## About Me
-
-실제 업무와 프로젝트에서 발생한 문제를 **코드, 데이터, 문서, 발표자료**로 정리하는 개발 지향 포트폴리오입니다.
-
-웹 업무 시스템, AI/NLP, Vision AI, CCTV 네트워크, 산업 데이터 분석 경험을 중심으로 정리하고 있습니다.  
-단순 결과물보다 **맡은 역할, 문제 해결 과정, 사용 기술, 결과물**이 함께 보이도록 구성했습니다.
-
----
-
-## Portfolio Map
-
-| Work Portfolio | School Projects | Competition |
-| --- | --- | --- |
-| <a href="https://github.com/yongnyong/tovnet"><img src="./assets/tovnet-logo.png" width="260"></a> | <a href="https://github.com/yongnyong/School-Projects"><img src="./assets/school-projects.png" width="300"></a> | <a href="https://github.com/yongnyong/competition-yong"><img src="./assets/competition-trophy.png" width="150"></a> |
-| **[TOVNET](https://github.com/yongnyong/tovnet)**<br><br>현장 업무 기반 R&D 및 개발 포트폴리오 | **[School-Projects](https://github.com/yongnyong/School-Projects)**<br><br>학교 팀 프로젝트 및 코드 기반 과제 모음 | **[competition-yong](https://github.com/yongnyong/competition-yong)**<br><br>대회, 수상, 대외활동 기록 |
-| `PHP` `Laravel` `MySQL` `CCTV` `RTSP` `Vision AI` | `Python` `NLP` `Data Analysis` `Network` `ML` | `Awards` `Portfolio` `Activities` `HTML` |
-
----
-
-## TOVNET Work Portfolio
-
-<p align="center">
-  <a href="https://github.com/yongnyong/tovnet">
-    <img src="./assets/tovnet-logo.png" width="360">
-  </a>
-</p>
-
-[tovnet](https://github.com/yongnyong/tovnet)는 실제 업무에서 수행한 개발, R&D 분석, 현장 네트워크 운영 경험을 정리한 저장소입니다.
-
-| Project | What I Worked On | Keywords |
-| --- | --- | --- |
-| [MES 업무관리 플랫폼](https://github.com/yongnyong/tovnet/tree/main/mes-portfolio) | 제조, 재고, 업무공유, 고객 A/S를 통합 관리하는 PHP 기반 사내 웹 시스템 | `PHP` `MySQL` `JavaScript` `Bootstrap` |
-| [TOVNET-SEG · 탄천 AI 모니터링](https://github.com/yongnyong/tovnet/tree/main/tovnet-seg-portfolio) | 토브넷 회사 실무로 중간발표 전부터 코드 직접 작성·전체 설계·개발, 이후 코드 전반 수정·재구성: 영상 수집·추론·ROI·재학습·평가·측정 저장·30분 예측·웹·센서·알림·현장 연결 | `Python` `PyTorch` `OneFormer` `Django` `RTSP` |
-| [USIM Management](https://github.com/yongnyong/tovnet/tree/main/usim-management-portfolio) | 엑셀 기반 USIM 관리 업무를 DB 기반 웹 시스템으로 전환 | `Laravel` `PHP` `MySQL` `Excel` |
-
----
-
-## School Projects
-
-| Project | Preview | Summary |
-| --- | --- | --- |
-| [5G to 6G Network Evolution](https://github.com/yongnyong/School-Projects/tree/main/network-evolution-portfolio) | <img src="https://raw.githubusercontent.com/yongnyong/School-Projects/main/network-evolution-portfolio/docs/images/slide-generation-comparison-03.png" width="230"> | 5G/6G 기술 비교, 핵심 기술, 산업 적용 사례를 정리한 네트워크 연구 프로젝트 |
-| [Ford Engine Fault Detection](https://github.com/yongnyong/School-Projects/tree/main/ford-engine-timeseries-portfolio) | <img src="https://raw.githubusercontent.com/yongnyong/School-Projects/main/ford-engine-timeseries-portfolio/docs/images/slide-fe-results-12.png" width="230"> | 엔진 센서 시계열 데이터를 활용한 이상 탐지 및 머신러닝 모델 비교 |
-| [Pronunciation-Based Japanese Translator](https://github.com/yongnyong/School-Projects/tree/main/japanese-pronunciation-translator) | <img src="https://raw.githubusercontent.com/yongnyong/School-Projects/main/japanese-pronunciation-translator/docs/images/slide-final-result-29.png" width="230"> | 발음 기반 입력을 활용한 일본어 번역 모델과 서비스 화면 설계 |
-| [Korean Toxic Comment Filter](https://github.com/yongnyong/School-Projects/tree/main/korean-toxic-comment-filter-clean) | `NLP`<br>`BERT`<br>`KoELECTRA` | 한국어 악성 댓글 및 혐오 표현 탐지를 위한 BERT 계열 텍스트 분류 실험 |
-
----
-
-## Competition & Activities
-
-<p align="center">
-  <a href="https://github.com/yongnyong/competition-yong">
-    <img src="./assets/competition-trophy.png" width="130">
-  </a>
-</p>
-
-[competition-yong](https://github.com/yongnyong/competition-yong)는 대회 참가, 수상 경험, 대외활동 포트폴리오를 정리하는 저장소입니다.
-
-| Item | Summary |
+| 프로젝트 | 구현과 검증 |
 | --- | --- |
-| [가톨릭대 AI CUK 혁신대회](https://github.com/yongnyong/competition-yong/tree/main/가톨릭대_ai_cuk_혁신대회) | 제4회 CUK혁신 아이디어 경진대회 장려상 수상, 공유대학 접근성 개선 서비스 기획 |
-| [NYPC Portfolio](https://github.com/yongnyong/competition-yong/tree/main/nypc_portfolio_upload%20(2)) | NYPC 지원 및 대회 활동을 위해 제작한 웹 포트폴리오 |
-| [Debate Award Portfolio](https://github.com/yongnyong/competition-yong/tree/main/debate-award-portfolio) | 제12회 가톨릭대학생 토론대회 대상 수상 경험 정리 |
+| **[TOVNET-SEG · 현장 영상 AI](https://github.com/yongnyong/tovnet/tree/main/tovnet-seg-portfolio)** | 현장 영상 수집 → OneFormer 추론·후처리 → 측정 이력·웹 관제의 전체 설계와 개발을 담당했습니다. [수작업 검증셋 결과](https://github.com/yongnyong/tovnet/blob/main/tovnet-seg-portfolio/EVALUATION.md)에서 부유물 IoU는 0.5492 → 0.7338, 배경 오탐률은 0.695% → 1.749%로 변했습니다. 후보 모델의 비교 결과이며 운영 성능이 아닙니다. |
+| **CCTV CMS · 배포 준비 중** | ASP.NET Core 기반 지도형 CCTV 관리 웹앱입니다. 카메라 등록·관리, 관리자/뷰어 권한 분리, WebRTC 라이브 뷰를 구현했습니다. 회사 소스와 운영 정보는 비공개입니다. |
+| **[CUK Career AI](https://github.com/yongnyong/cuk-career-ai) · 팀 프로젝트** | 공고 수집, 원문 근거를 확인하는 AI 기능, 자격 판정 규칙을 하나의 학생용 서비스로 구성했습니다. [서비스 데모](https://cuk-career-ai.vercel.app) · Next.js / Python / PostgreSQL |
+| **[MES 통합 업무 플랫폼](https://github.com/yongnyong/tovnet/tree/main/mes-portfolio) · 회사 협업** | 영업, 생산·재고, 배송·설치까지 이어지는 업무 시스템의 개발과 확장 과정을 정리했습니다. PHP / MySQL |
+| **기회 탐색 비서 · 개인 프로토타입** | LangChain Deep Agents로 공고를 확인하고 자격에 맞는 변화만 알리는 흐름을 구현했습니다. 가상 이벤트로 새 공고, 중복, 마감 정정, 승인 거절을 재현합니다. |
 
----
+## 직무별로 볼 프로젝트
 
-## Tech Stack
+- **비전 AI / ML 엔지니어:** [현장 영상 AI](https://github.com/yongnyong/tovnet/tree/main/tovnet-seg-portfolio) · [엔진 센서 시계열 분류](https://github.com/yongnyong/School-Projects/tree/main/ford-engine-timeseries-portfolio)
+- **백엔드 / 서비스 개발:** CCTV CMS · [MES](https://github.com/yongnyong/tovnet/tree/main/mes-portfolio) · [USIM 관리 시스템](https://github.com/yongnyong/tovnet/tree/main/usim-management-portfolio)
+- **응용 AI / LLM:** [CUK Career AI](https://github.com/yongnyong/cuk-career-ai) · [한국어 유해 댓글 분류](https://github.com/yongnyong/School-Projects/tree/main/korean-toxic-comment-filter-clean) · [일본어 발음 기반 번역](https://github.com/yongnyong/School-Projects/tree/main/japanese-pronunciation-translator)
 
-| Area | Stack |
-| --- | --- |
-| Web / Backend | `PHP` `Laravel` `MySQL` `MariaDB` `JavaScript` `Bootstrap` `Blade` |
-| AI / NLP / Data | `Python` `PyTorch` `Hugging Face Transformers` `BERT` `KoELECTRA` `Seq2Seq` `Pandas` `Scikit-learn` |
-| Vision / Network / Field | `RTSP` `CCTV` `NAT` `Port Forwarding` `DHCP` `Omada` `FFmpeg` `Semantic Segmentation` |
-| Tools | `Git` `GitHub` `PyCharm` `Excel` `PowerPoint` `Markdown` |
+## 그 밖의 기록
 
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yongnyong&show_icons=true&hide_border=true" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yongnyong&layout=compact&hide_border=true" height="160">
-</p>
-
----
-
-## Current Direction
-
-- 실무에서 수행한 업무를 포트폴리오 형태로 구조화
-- 현장 문제 해결 과정을 코드와 문서로 함께 기록
-- AI/NLP, Vision AI, 네트워크, 웹 시스템 개발 경험을 연결
-- 프로젝트별 README 품질 개선 및 GitHub 프로필 정리
+[학교 프로젝트](https://github.com/yongnyong/School-Projects) · [5G/6G 기술 조사](https://github.com/yongnyong/School-Projects/tree/main/network-evolution-portfolio) · [Physical AI 논문 스터디](https://github.com/yongnyong/PAPERSTUDY) · [대회·수상·활동](https://github.com/yongnyong/competition-yong)
