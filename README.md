@@ -6,7 +6,7 @@
 
 | 프로젝트 | 구현과 검증 |
 | --- | --- |
-| **[TOVNET-SEG · 현장 영상 AI](https://github.com/yongnyong/tovnet/tree/main/tovnet-seg-portfolio)** | 현장 영상 수집 → OneFormer 추론·후처리 → 측정 이력·웹 관제의 전체 설계와 개발을 담당했습니다. [수작업 검증셋 결과](https://github.com/yongnyong/tovnet/blob/main/tovnet-seg-portfolio/EVALUATION.md)에서 부유물 IoU는 0.5492 → 0.7338, 배경 오탐률은 0.695% → 1.749%로 변했습니다. 후보 모델의 비교 결과이며 운영 성능이 아닙니다. |
+| **[TOVNET-SEG · 현장 영상 AI](https://github.com/yongnyong/tovnet/tree/main/tovnet-seg-portfolio)** | 2026년 6월 합류해 초기 모델과 서버를 이어받은 뒤, 재학습·경보·웹 관제의 설계와 개발을 담당했습니다. [공인시험](https://github.com/yongnyong/tovnet/blob/main/tovnet-seg-portfolio/CERTIFICATION.md)(저장된 영상 470장)에서 mIoU 90.41%(목표 85%), 경보 정확도 97.66%(목표 89%)가 나왔습니다. 경보가 필요한 70장 중 7장은 놓쳤습니다. 한국환경산업기술원 지원사업의 결과입니다. |
 | **CCTV CMS · 배포 준비 중** | ASP.NET Core 기반 지도형 CCTV 관리 웹앱입니다. 카메라 등록·관리, 관리자/뷰어 권한 분리, WebRTC 라이브 뷰를 구현했습니다. 회사 소스와 운영 정보는 비공개입니다. |
 | **[CUK Career AI](https://github.com/yongnyong/cuk-career-ai) · 팀 프로젝트** | 공고 수집, 원문 근거를 확인하는 AI 기능, 자격 판정 규칙을 하나의 학생용 서비스로 구성했습니다. [서비스 데모](https://cuk-career-ai.vercel.app) · Next.js / Python / PostgreSQL |
 | **[MES 통합 업무 플랫폼](https://github.com/yongnyong/tovnet/tree/main/mes-portfolio) · 회사 협업** | 영업, 생산·재고, 배송·설치까지 이어지는 업무 시스템의 개발과 확장 과정을 정리했습니다. PHP / MySQL |
